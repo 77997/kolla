@@ -203,6 +203,10 @@ SOURCES = {
         'type': 'url',
         'location': ('$tarballs_base/openstack/mistral/'
                      'mistral-${openstack_branch}.tar.gz')},
+    'mistral-base-plugin-mistral-extra': {
+        'type': 'url',
+        'location': ('$tarballs_base/openstack/mistral-extra/'
+                     'mistral-extra-${openstack_branch}.tar.gz')},
     'mistral-base-plugin-tacker': {
         'type': 'url',
         'location': ('$tarballs_base/openstack/tacker/'
